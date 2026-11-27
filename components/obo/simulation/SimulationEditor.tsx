@@ -15,7 +15,7 @@ import { TextFormatPreview } from './TextFormatPreview';
 import { PlaybackBar } from '../PlaybackBar';
 import { usePlayback } from '../playback';
 
-const domains:Record<string,string>={process:'프로세스·스레드',cpu:'CPU',sync:'동기화·교착',memory:'메모리',filesystem:'파일·디스크',kernel:'커널·I/O'};
+export const domains:Record<string,string>={process:'프로세스·스레드',cpu:'CPU',sync:'동기화·교착',memory:'메모리',filesystem:'파일·디스크',kernel:'커널·I/O'};
 const fieldClass='w-full rounded-md border border-slate-200 bg-white px-2 py-1.5 text-xs';
 /** Simple-mode playback: the shared bar, a start state before the first scene. */
 export function Playback({execution,cursor,setCursor,stopAt,wrongAt}:{execution:ModelRun|null;cursor:number;setCursor:(cursor:number)=>void;stopAt?:number;wrongAt?:number|null}) {
